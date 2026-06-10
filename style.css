@@ -1,0 +1,141 @@
+*{
+    margin:0%;
+    padding:0%;
+    box-sizing:border-box;
+    font-family: 'Gill Sans';
+    /* font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif; */
+}
+
+html,body{
+    height:100%;
+    width:100%;
+    font-family: 'Gill Sans';
+}
+
+#main{
+    height:100%;
+    width:100%;
+    background-color:rgb(139, 116, 116);
+}
+
+#header{
+    position:fixed;
+    height:15%;
+    width:100%;
+    background-color:rgb(255, 255, 255);
+    display:flex;
+    Align-items:center;
+    justify-content:space-around;
+}
+
+#logo{
+    height: 70%;
+    /* margin: 25px;  */
+}
+
+#logo img{
+    height:100%;
+    width:100%;
+    object-fit :cover;
+}
+
+.texts{
+    color:rgb(66, 66, 132);
+    /* margin-left:25px; */
+    display:flex;
+    /* background-color:rgb(164, 72, 72); */
+}
+.texts:hover{
+    color:rgb(109, 147, 154);
+}
+
+#contactDetails{
+    /* margin-left: 40px; */
+    font-weight: lighter;
+}
+
+.icons{
+    padding: 10px;
+    border-radius: 50%;
+    /* margin-left: 25px; */
+}
+.icons:hover{
+    background-color:lightblue ;
+}   
+
+#login{
+    padding: 10px;
+    border-radius: 50%;
+    display:flex;
+    /* margin-left: 25px; */
+}
+#login:hover{
+    background-color:lightblue ;
+}
+
+#try{
+    background-color:rgb(173, 87, 87);
+    padding: 10px 20px;
+    margin-left: 25px;
+}
+#try:hover{
+    background-color:rgb(49, 26, 26);
+}
+    
+
+#fakeheader{
+    height:15%;
+    width:100%;
+    background-color:rgb(255,  255, 255);
+}
+
+#page1{
+    height:85%;
+    width:100%;
+    background-color:rgb(18, 13, 171);
+}
+
+#strip{
+    height:7%;
+    width:100%;
+    background-color:rgb(169, 173, 87);
+    display:flex;
+    Align-items:center;
+    justify-content:space-around;
+}
+
+#content{
+    height:76%;
+    width:100%;
+    background-color:lightblue;
+    display:flex;
+}
+
+#box1{
+    height:100%;
+    width:50%;
+    background-color:rgb(61, 33, 170);
+}
+#box2{
+    height:100%;
+    width:50%;
+    background-color:rgb(253, 253, 255);
+}
+
+#tagline{
+    height:17%;
+    width:100%;
+    background-color:rgb(169, 173, 87);
+    display:flex;
+    Align-items:center;
+    justify-content:space-around;
+}
+
+
+
+#page2{
+    height:85%;
+    width:100%;
+    background-color:rgb(61, 33, 170);
+    
+}
